@@ -1,0 +1,33 @@
+VCS:Version Control System & GIT repo.
+
+Staging Area
+commands:
+add
+commit
+push
+
+Branches:
+issues & pull request
+
+
+==> git is a vcs, act as local repository & contains all versions of products.
+
+
+
+
+
+stage 1(GIT)			stage 2 Git Hub repo
+step 1	step 2	step 3	step 4
+working directory	staging area	local repository	Git Hub repo.
+			
+
+
+
+
+
+
+
+
+
+
+
